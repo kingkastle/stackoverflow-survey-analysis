@@ -58,4 +58,4 @@ mature, well-paid, AI-assisted profession. Experience compounds, location still
 rules pay, and AI tools quietly became as normal as a code editor.
 
 *Curious about the details? The full analysis, code, and Dockerized environment
-are on [GitHub](#).*
+are on [GitHub](https://github.com/kingkastle/stackoverflow-survey-analysis).*
