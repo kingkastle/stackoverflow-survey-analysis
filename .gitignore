@@ -1,0 +1,10 @@
+# Data files are large (140+ MB) and reproducible via scripts/download_data.py
+data/*.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

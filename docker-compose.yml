@@ -1,0 +1,11 @@
+services:
+  notebook:
+    build: .
+    image: ds-blog-post:latest
+    container_name: ds-blog-post
+    ports:
+      - "8888:8888"
+    volumes:
+      # Mount the project so notebooks, data, and scripts persist on the host.
+      - ./:/home/jovyan/work
+    working_dir: /home/jovyan/work

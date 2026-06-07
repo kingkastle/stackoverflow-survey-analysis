@@ -1,0 +1,9 @@
+Compare dataset from 2025:
+
+https://media.githubusercontent.com/media/StackExchange/Survey/refs/heads/main/packages/archive/2025/results.csv
+
+and 2015:
+
+https://media.githubusercontent.com/media/StackExchange/Survey/refs/heads/main/packages/archive/2015/results.csv
+
+to build the project

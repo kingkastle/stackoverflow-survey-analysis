@@ -1,0 +1,14 @@
+Project Environment
+Use the following Python packages in a Jupyter Notebook environment to complete the code portion of this project:
+
+ pandas
+ numpy
+ scikit-learn
+ matplotlib
+ seaborn
+Workspace Instructions
+You may use the Workspace below, or a local environment setup, to complete your analysis.
+
+There is no "starter" notebook in the Workspace. Create a new notebook to begin.
+
+Note that you will not be able to submit your project through this Workspace. Instead, you need to push your code to GitHub and publish your blog post to a public platform, and submit those links.

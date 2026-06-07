@@ -1,0 +1,9 @@
+During this project, you will write a blog post that answers the following question from your chosen data set.
+
+Questions:
+
+What are the most important features of the data set, what do they mean, and how do they drive the predicted outcome? 
+What unusual, or creative, insights are you able to gather from the data set?
+How accurate is the model that you have trained to predict the data in the data set?
+What will happen in a creative, predictive, scenario using the model that you have trained?
+The purpose of the project is to show that you understand the information presented to you and can explain it in a clear way to an audience.
